@@ -33,3 +33,6 @@ include vendor/oneplus/astonc/BoardConfigVendor.mk
 
 # SEPolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
+# OPLUS Fusion Light Sensor SEPolicy
+-include vendor/oneplus/fusion/sepolicy/SEPolicy.mk

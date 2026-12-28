@@ -1,0 +1,5 @@
+r_dir_file(horae, vendor_sysfs_graphics)
+r_dir_file(horae, vendor_sysfs_kgsl)
+r_dir_file(horae, vendor_sysfs_kgsl_gpuclk)
+r_dir_file(horae, vendor_sysfs_kgsl_gpubusy)
+r_dir_file(horae, vendor_sysfs_soc)

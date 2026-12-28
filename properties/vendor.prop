@@ -2,7 +2,7 @@
 bluetooth.device.default_name=OnePlus Ace 3
 
 # Graphics
-ro.surface_flinger.set_touch_timer_ms=300
+ro.surface_flinger.set_touch_timer_ms=1000
 
 # USB
 vendor.usb.product_string=OnePlus Ace 3

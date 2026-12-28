@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "AstoncDolbyProfilesOverlay",
+    system_ext_specific: true,
+    static_libs: ["com.crdroid.apps.resources"],
+}

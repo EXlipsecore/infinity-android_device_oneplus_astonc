@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lunaris.dolby.overlay.astonc">
+
+    <overlay
+        android:isStatic="true"
+        android:priority="101"
+        android:targetPackage="org.lunaris.dolby"
+        android:targetName="LunarisDolby" />
+</manifest>

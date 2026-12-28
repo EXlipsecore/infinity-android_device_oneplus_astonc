@@ -1,2 +1,12 @@
 # IFAA
 sys.oplus.ifaa.model=ONEPLUS-R23801
+
+# Infinity-X
+ro.product.marketname=OnePlus Ace 3
+ro.infinity.soc=Snapdragon® 8 Gen 2 Mobile Platform
+ro.infinity.battery=5500 mAh (TYP)
+ro.infinity.display=6.78-inch 120HZ LTPO AMOLED
+ro.infinity.camera=Front 16 MP | Rear 50 MP + 8 MP + 2 MP
+
+# Bluetooth
+persist.bluetooth.a2dp_aac.vbr_supported=true

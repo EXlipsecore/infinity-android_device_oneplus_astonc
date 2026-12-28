@@ -55,7 +55,7 @@ PRODUCT_PACKAGES += \
     OPlusSystemUIResTarget
 
 # Power
-$(call soong_config_set,qtipower,mode_ext_lib,power-ext-oplus)
+$(call soong_config_set,power_libperfmgr,mode_extension_lib,//hardware/oplus:power-ext-oplus)
 
 # Sensors
 PRODUCT_PACKAGES += \
@@ -92,3 +92,9 @@ $(call inherit-product, vendor/oneplus/astonc/astonc-vendor.mk)
 # DeviceSettings
 PRODUCT_PACKAGES += \
     DeviceSettings
+
+# Fast charging
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23861/charging_thermal_config_default.txt \
+    $(LOCAL_PATH)/configs/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23801/charging_thermal_config_default.txt \
+    $(LOCAL_PATH)/configs/fastchg/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/23801/charging_hyper_mode_config.txt

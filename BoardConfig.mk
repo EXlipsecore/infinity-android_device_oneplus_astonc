@@ -36,3 +36,6 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # OPLUS Fusion Light Sensor SEPolicy
 -include vendor/oneplus/fusion/sepolicy/SEPolicy.mk
+
+# OPlus Camera SEPolicy
+-include vendor/oplus/camera/sepolicy/SEPolicy.mk

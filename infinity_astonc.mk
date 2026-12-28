@@ -33,3 +33,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=PJE110 \
     SystemDevice=OP5CF9L1 \
     SystemName=PJE110
+
+# Exclude Aperture when OPlusCamera is present
+ifneq ($(wildcard vendor/oplus/camera/camera-vendor.mk),)
+PRODUCT_NO_CAMERA := true
+endif

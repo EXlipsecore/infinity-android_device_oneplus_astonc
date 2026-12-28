@@ -132,7 +132,8 @@ public class KeyHandler implements DeviceKeyHandler {
         mAppLaunchController = new AppLaunchController(mContext);
 
         mContext.registerReceiver(mSliderUpdateReceiver,
-                new IntentFilter(Constants.ACTION_UPDATE_SLIDER_SETTINGS));
+                new IntentFilter(Constants.ACTION_UPDATE_SLIDER_SETTINGS),
+                Context.RECEIVER_EXPORTED);
 
         mInputManager = mContext.getSystemService(InputManager.class);
     }

@@ -17,6 +17,10 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:settings="http://schemas.android.com/apk/res/org.lineageos.device.settings">
 
+    <org.lineageos.device.settings.banner.DeviceBannerPreference
+        android:key="device_banner"
+        android:order="-100" />
+
     <PreferenceCategory
         android:key="slider"
         android:title="@string/notification_slider_category_title">

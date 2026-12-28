@@ -219,7 +219,7 @@ public class DeviceSettingsService extends Service {
         filter.addAction(Intent.ACTION_POWER_DISCONNECTED);
 
         try {
-            registerReceiver(mReceiver, filter);
+            registerReceiver(mReceiver, filter, Context.RECEIVER_EXPORTED);
             if (Constants.DEBUG) Log.i(TAG, "Receivers registered");
         } catch (Exception e) {
             Log.e(TAG, "Failed to register receivers", e);

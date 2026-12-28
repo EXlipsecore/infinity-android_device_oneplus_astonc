@@ -49,6 +49,7 @@ import org.lineageos.device.settings.display.AodBrightnessController;
 import org.lineageos.device.settings.display.DisplayModeController;
 import org.lineageos.device.settings.display.HbmController;
 import org.lineageos.device.settings.display.PwmController;
+import org.lineageos.device.settings.banner.DeviceBannerPreference;
 import org.lineageos.device.settings.fastcharge.FastChargeController;
 import org.lineageos.device.settings.utils.AppPreferencesHelper;
 import org.lineageos.device.settings.utils.FileUtils;
@@ -81,10 +82,12 @@ public class DeviceSettings extends SettingsBasePreferenceFragment
     private DisplayModeController mDisplayModeController;
     private AodBrightnessController mAodBrightnessController;
     private FastChargeController mFastChargeController;
+    private DeviceBannerPreference mBannerPref;
 
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         addPreferencesFromResource(R.xml.main);
+        mBannerPref = findPreference("device_banner");
 
         mHbmController = HbmController.getInstance(getContext());
         mPwmController = PwmController.getInstance(getContext());
@@ -128,6 +131,7 @@ public class DeviceSettings extends SettingsBasePreferenceFragment
         initFastChargePreferences();
 
         // Sync UI state based on current HBM/PWM state
+        if (mBannerPref != null) mBannerPref.refreshStats();
         syncHbmPwmState();
 
         initNotificationSliderPreference();

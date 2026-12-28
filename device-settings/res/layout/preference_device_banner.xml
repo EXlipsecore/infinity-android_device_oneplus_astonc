@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="12dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <org.lineageos.device.settings.banner.BannerCardView
+        android:id="@+id/banner_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="true"
+        android:clipToPadding="true">
+
+        <ImageView
+            android:id="@+id/banner_art"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/oplus_banner"
+            android:importantForAccessibility="no" />
+
+        <FrameLayout
+            android:id="@+id/banner_plate"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:clipChildren="true"
+            android:clipToPadding="true">
+
+            <ImageView
+                android:id="@+id/banner_plate_blur"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:src="@drawable/oplus_banner"
+                android:importantForAccessibility="no" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#40000000" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView android:layout_width="15dp" android:layout_height="15dp" android:src="@drawable/ic_banner_device" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:text="Device" android:textColor="#FF8A97A6" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_device_sku" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:textColor="#FFB0BCC9" android:textSize="12sp" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_device_model" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12R" android:textColor="#FFF2F5F8" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView android:layout_width="15dp" android:layout_height="15dp" android:src="@drawable/ic_banner_ram" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:text="RAM" android:textColor="#FF8A97A6" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_ram_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:textColor="#FFF2F5F8" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView android:layout_width="15dp" android:layout_height="15dp" android:src="@drawable/ic_banner_storage" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:text="Storage" android:textColor="#FF8A97A6" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_storage_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:textColor="#FFF2F5F8" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView android:layout_width="15dp" android:layout_height="15dp" android:src="@drawable/ic_banner_battery" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:text="Battery" android:textColor="#FF8A97A6" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_battery_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6dp" android:textColor="#FFB0BCC9" android:textSize="12sp" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_battery_pct" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:textColor="#FFF2F5F8" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView android:layout_width="15dp" android:layout_height="15dp" android:src="@drawable/ic_banner_health" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="6dp" android:text="Health" android:textColor="#FF8A97A6" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                    <TextView android:id="@+id/banner_health_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:textColor="#FFF2F5F8" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:singleLine="true" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </FrameLayout>
+    </org.lineageos.device.settings.banner.BannerCardView>
+</FrameLayout>

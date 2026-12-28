@@ -340,7 +340,7 @@ public class ForegroundAppDetector {
         try {
             IntentFilter filter = new IntentFilter();
             filter.addAction(Intent.ACTION_SCREEN_ON);
-            mContext.registerReceiver(mScreenReceiver, filter);
+            mContext.registerReceiver(mScreenReceiver, filter, Context.RECEIVER_EXPORTED);
             if (Constants.DEBUG) Log.i(TAG, "Screen receiver registered");
         } catch (Exception e) {
             Log.e(TAG, "Failed to register screen receiver", e);

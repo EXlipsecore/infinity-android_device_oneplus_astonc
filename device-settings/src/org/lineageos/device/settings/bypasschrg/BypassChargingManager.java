@@ -214,7 +214,7 @@ public class BypassChargingManager extends Service {
         };
 
         try {
-            registerReceiver(mBatteryReceiver, new IntentFilter(Intent.ACTION_BATTERY_CHANGED));
+            registerReceiver(mBatteryReceiver, new IntentFilter(Intent.ACTION_BATTERY_CHANGED), Context.RECEIVER_EXPORTED);
             if (Constants.DEBUG) Log.i(TAG, "Battery receiver registered");
         } catch (Exception e) {
             Log.e(TAG, "Failed to register battery receiver", e);

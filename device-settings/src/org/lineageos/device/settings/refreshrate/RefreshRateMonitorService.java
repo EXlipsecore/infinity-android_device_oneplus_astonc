@@ -39,7 +39,7 @@ public class RefreshRateMonitorService extends Service {
     // Panel max is 120 on aston. Defining auto explicitly (instead of restoring the
     // user's Android "Smooth display" baseline, which is often 60) is what keeps
     // auto from welding the ceiling to 60Hz.
-    private static final float AUTO_MIN_REFRESH_RATE = 60f;
+    private static final float AUTO_MIN_REFRESH_RATE = 120f;
     private static final float AUTO_PEAK_REFRESH_RATE = 120f;
 
     // ===== Lifecycle =====

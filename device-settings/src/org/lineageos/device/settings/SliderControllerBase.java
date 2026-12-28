@@ -107,8 +107,13 @@ public abstract class SliderControllerBase {
         if (mVibrator == null) {
             return;
         }
-        boolean enabled = Settings.System.getIntForUser(mContext.getContentResolver(),
-                Settings.System.TOUCHSCREEN_GESTURE_HAPTIC_FEEDBACK, 1, UserHandle.USER_CURRENT) != 0;
+        boolean enabled = true;
+        try {
+            enabled = lineageos.providers.LineageSettings.System.getIntForUser(mContext.getContentResolver(),
+                    lineageos.providers.LineageSettings.System.TOUCHSCREEN_GESTURE_HAPTIC_FEEDBACK, 1, UserHandle.USER_CURRENT) != 0;
+        } catch (Exception ignored) {
+            enabled = true;
+        }
         if (enabled) {
             mVibrator.vibrate(50);
         }

@@ -11,11 +11,25 @@ on boot
     # init.oplus.display.rc; keep here so DeviceSettings can always write it.
     chown system system /sys/kernel/oplus_display/aod_light_mode_set
     chmod 0666 /sys/kernel/oplus_display/aod_light_mode_set
-    # Panel test-TE counter (real DDIC refresh rate); DeviceSettingsService
-    # writes 1 at boot to enable the irq, GameBar FPS meter reads the rate
+    # Panel test-TE counter (real DDIC refresh rate); SurfaceFlinger
+    # RefreshRateOverlayNode writes 1/0 while the overlay is shown and reads the rate
     chown system system /sys/kernel/oplus_display/test_te
     chmod 0664 /sys/kernel/oplus_display/test_te
     # ADFR min fps request (0 = dynamic LTPO, N = fixed); written by
     # RefreshRateMonitorService alongside the MIN/PEAK refresh rate settings
+    chown system system /sys/kernel/oplus_display/adfr_min_fps
+    chmod 0664 /sys/kernel/oplus_display/adfr_min_fps
+
+# Re-apply display sysfs DAC after boot completes in case msm_drm async probe
+# registered /sys/kernel/oplus_display/* after the initial on boot trigger.
+on property:sys.boot_completed=1
+    chown system system /sys/kernel/oplus_display/pwm_onepulse
+    chmod 0666 /sys/kernel/oplus_display/pwm_onepulse
+    chown system system /sys/kernel/oplus_display/hbm_max
+    chmod 0664 /sys/kernel/oplus_display/hbm_max
+    chown system system /sys/kernel/oplus_display/aod_light_mode_set
+    chmod 0666 /sys/kernel/oplus_display/aod_light_mode_set
+    chown system system /sys/kernel/oplus_display/test_te
+    chmod 0664 /sys/kernel/oplus_display/test_te
     chown system system /sys/kernel/oplus_display/adfr_min_fps
     chmod 0664 /sys/kernel/oplus_display/adfr_min_fps

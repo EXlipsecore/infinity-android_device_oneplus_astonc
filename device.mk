@@ -108,6 +108,10 @@ $(call inherit-product-if-exists, vendor/oneplus/ir/config.mk)
 # OPLUS Fusion Light Sensor
 $(call inherit-product-if-exists, vendor/oneplus/fusion/fusion-vendor.mk)
 # OPlus Camera & Gallery
+PRODUCT_PACKAGES += \
+    libapsfixup \
+    sr_models.bin_symlink \
+    sr_ref_models.bin_symlink
 $(call inherit-product-if-exists, vendor/oplus/camera/camera-vendor.mk)
 PRODUCT_ENFORCE_SELINUX_TREBLE_LABELING := false
 

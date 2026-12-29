@@ -38,3 +38,10 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 ifneq ($(wildcard vendor/oplus/camera/camera-vendor.mk),)
 PRODUCT_NO_CAMERA := true
 endif
+
+# Exclude Glimpse when OppoGallery2 is present
+ifneq ($(wildcard vendor/oplus/camera/camera-vendor.mk),)
+PRODUCT_PACKAGES_REMOVE += \
+    Glimpse \
+    GlimpseFrameworksBaseOverlay
+endif

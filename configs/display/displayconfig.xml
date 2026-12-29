@@ -218,10 +218,10 @@
          and applies max(percentage threshold, value +/- minimum). -->
     <ambientBrightnessChangeThresholds>
         <brighteningThresholds>
-            <minimum>6</minimum>
+            <minimum>2.5</minimum>
         </brighteningThresholds>
         <darkeningThresholds>
-            <minimum>7</minimum>
+            <minimum>2.0</minimum>
         </darkeningThresholds>
     </ambientBrightnessChangeThresholds>
 </displayConfiguration>

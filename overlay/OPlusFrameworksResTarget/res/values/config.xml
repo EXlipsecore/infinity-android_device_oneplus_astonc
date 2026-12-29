@@ -49,8 +49,8 @@
          when adapting to brighter or darker environments.  This parameter controls how quickly
          brightness changes occur in response to an observed change in light level that exceeds the
          hysteresis threshold. -->
-    <integer name="config_autoBrightnessBrighteningLightDebounce">2000</integer>
-    <integer name="config_autoBrightnessDarkeningLightDebounce">4000</integer>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">600</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">1200</integer>
 
     <!-- The maximum range of gamma adjustment possible using the screen
          auto-brightness adjustment setting. -->
@@ -262,8 +262,8 @@
          the screen brightness is recalculated. See the config_ambientThresholdLevels
          description for how the constraint value is chosen. -->
     <integer-array name="config_ambientBrighteningThresholds">
-     <item>1000</item> <!-- 0 - 50 -->
-     <item>500</item>  <!-- 50 - 150 -->
+     <item>400</item> <!-- 0 - 50 -->
+     <item>300</item>  <!-- 50 - 150 -->
      <item>400</item>  <!-- 150 - 500 -->
      <item>300</item>  <!-- 500 - 1000 -->
      <item>300</item>  <!-- 1000 - 2000 -->
@@ -278,8 +278,8 @@
          the screen brightness is recalculated. See the config_ambientThresholdLevels
          description for how the constraint value is chosen. -->
     <integer-array name="config_ambientDarkeningThresholds">
-        <item>400</item>  <!--     0 - 50    -->
-        <item>500</item>  <!--    50 - 150   -->
+        <item>300</item>  <!--     0 - 50    -->
+        <item>350</item>  <!--    50 - 150   -->
         <item>600</item>  <!--   150 - 500   -->
         <item>600</item>  <!--   500 - 1000  -->
         <item>600</item>  <!--  1000 - 2000  -->

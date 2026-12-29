@@ -6,3 +6,6 @@ ro.vendor.oplus.regionmark=CN
 
 # Display
 persist.vendor.display.pxlw.iris_feature=0x407f0780
+
+# Graphics
+debug.sf.latch_unsignaled=0

@@ -10,12 +10,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from astonc device
 $(call inherit-product, device/oneplus/astonc/device.mk)
 
-# Inherit some common Lineage stuff.
+# Infinity-X Flags
 INFINITY_MAINTAINER := EXlipsecore
 TARGET_HAS_UDFPS := true
 WITH_GAPPS := true
 BYPASS_CHARGE_SUPPORTED := true
 
+# Inherit some common Infinity-X stuff.
 $(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
 PRODUCT_NAME := infinity_astonc

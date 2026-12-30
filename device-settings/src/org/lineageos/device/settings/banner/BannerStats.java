@@ -148,15 +148,15 @@ public final class BannerStats {
     }
 
     private static String readHealth() {
-        for (String p : SOH_NODES) {
-            Integer v = readPct(p);
-            if (v != null) return String.format(Locale.US, "%d%%", v);
-        }
         Long full = readLong("/sys/class/power_supply/battery/charge_full");
         Long design = readLong("/sys/class/power_supply/battery/charge_full_design");
         if (full != null && design != null && full > 0 && design > 0) {
             int pct = (int) Math.min(100L, Math.max(1L, (100L * full) / design));
             return String.format(Locale.US, "%d%%", pct);
+        }
+        for (String p : SOH_NODES) {
+            Integer v = readPct(p);
+            if (v != null) return String.format(Locale.US, "%d%%", v);
         }
         return "--";
     }
